@@ -1,5 +1,4 @@
 { pkgs, ... }:
-
 {
   imports = [
     ./languages/lang.nix
@@ -13,11 +12,11 @@
     defaultEditor = true;
     vimAlias = true;
 
-    extraConfigLuaPost = ''
-      vim.opt.runtimepath:prepend(vim.fn.expand("~/.config/nvim"))
-      local ok, matugen = pcall(require, "matugen")
-      matugen.setup()
-    '';
+    # extraConfigLuaPost = ''
+    # vim.opt.runtimepath:prepend(vim.fn.expand("~/.config/nvim"))
+    # local ok, matugen = pcall(require, "matugen")
+    # matugen.setup()
+    # '';
 
     colorschemes = {
       base16.enable = true;
@@ -41,6 +40,8 @@
       lualine.enable = true;
       cmp = {
         enable = true;
+
+        autoEnableSources = true;
 
         settings = {
           sources = [

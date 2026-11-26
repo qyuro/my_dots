@@ -6,8 +6,8 @@
       enable = true;
       allowPing = false;
 
-      allowedTCPPorts = [ 23145 ];
-      allowedUDPPorts = [ 23145 ];
+      allowedTCPPorts = [ 6800 ];
+      allowedUDPPorts = [ 6800 ];
     };
     # nftables.enable = true;
     #FOR TEST GITLAB/DOCKER

@@ -1,4 +1,4 @@
-{ pkgs,inputs, ... }:
+{ pkgs, inputs, ... }:
 {
   # nixpkgs.overlays = [ inputs.niri.overlays.niri ];
   programs.niri = {
@@ -6,8 +6,8 @@
     # package = pkgs.niri-unstable;
     useNautilus = true;
   };
-  environment.systemPackages = with pkgs;[
+  environment.systemPackages = with pkgs; [
     xwayland-satellite
   ];
-  
+
 }

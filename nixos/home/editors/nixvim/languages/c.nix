@@ -23,10 +23,10 @@
   };
   home.packages = with pkgs; [
     # (lib.hiPrio unstable.clang) # иначе bin/ld.bfd конфликтует с gcc-wrapper в home-manager-path
-    unstable.clang
+    # unstable.clang
     clang-tools
     lldb
-    # unstable.gcc
+    unstable.gcc
     cmake
     gnumake
   ];

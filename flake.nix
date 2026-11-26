@@ -15,6 +15,31 @@
 
     nxv.url = "github:utensils/nxv";
 
+    hyprfm = {
+      url = "github:soyeb-jim285/hyprfm";
+      # inputs.nixpkgs.follows = "nixpkgs";
+    };
+
+    # hyprland-scroll = {
+    #   url = "github:yayuuu/hyprland-scroll-overview";
+    #   inputs.nixpkgs.follows = "nixpkgs";
+    #   inputs.hyprland.follows = "hyprland";
+    # };
+
+    ags = {
+      url = "github:aylur/ags";
+      inputs.nixpkgs.follows = "nixpkgs";
+      inputs.astal.follows = "astal";
+    };
+    astal = {
+      url = "github:aylur/astal";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
+    stylix = {
+      url = "github:nix-community/stylix/release-26.05";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     # kineticwe = {
     # url = "gitlab:theblackdon/kineticwe";
     # inputs.nixpkgs.follows = "nixpkgs";
@@ -125,6 +150,10 @@
       # kineticwe,
       nix-cachyos-kernel,
       nxv,
+      stylix,
+      astal,
+      ags,
+      hyprfm,
       # hyprexpo,
       ...
     }@inputs:
@@ -189,10 +218,12 @@
               # hyprexpo.overlays.default
               nix-cachyos-kernel.overlays.pinned
               nxv.overlays.default
+              hyprfm.overlays.default
             ];
           }
 
           # horizon.nixosModules.default
+          stylix.nixosModules.stylix
           nix-craftapps.nixosModules.default
           zapret-discord-youtube.nixosModules.withTestTools
           lecoo-control-center.nixosModules.default
@@ -204,6 +235,7 @@
             home-manager.sharedModules = [
               nixvim.homeModules.nixvim
               hermes-agent.homeManagerModules.default
+              ags.homeManagerModules.default
             ];
 
             home-manager.useGlobalPkgs = true;

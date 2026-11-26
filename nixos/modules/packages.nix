@@ -11,6 +11,11 @@
   };
   environment.systemPackages = with pkgs; [
 
+    ###FOR_PIPEWIRE
+    qpwgraph
+    pwvucontrol
+    pipewire
+    easyeffects
     ###FROM FLAKES
     nxv
     # horizon-launcher
@@ -23,12 +28,13 @@
     dino
     ###WINE
     wineWow64Packages.yabridge
+    # wineWow64Packages.stagingFull
     winetricks
     yabridge
     yabridgectl
     # (yabridgectl.override { wine = wineWow64Packages.stagingFull; })
     ###FORGAME
-    faugus-launcher
+    unstable.faugus-launcher
     ###TONELIB
     carla
     neural-amp-modeler-lv2
@@ -72,7 +78,6 @@
     hyperfine
     yazi
     duf
-    qpwgraph
     totem
     kitty
     nvtopPackages.full
@@ -83,7 +88,8 @@
     eog
     cava
     onlyoffice-desktopeditors
-    nautilus
+    # nautilus
+    hyprfm
     osu-lazer-bin
     qbittorrent
     ###FOR_PROGRAMMING###

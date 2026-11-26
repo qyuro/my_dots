@@ -1,9 +1,5 @@
 {
   pkgs,
-  inputs,
-  # config,
-  # lib,
-  # unstable,
   ...
 }:
 {
@@ -19,12 +15,5 @@
     xwayland.enable = true;
     package = null;
     portalPackage = null;
-    plugins = [
-      # inputs.hyprland-plugins.packages.${pkgs.stdenv.hostPlatform.system}.hyprexpo
-      # pkgs.hyprlandPlugins.hy3
-      # inputs.hyprexpo.packages.${pkgs.stdenv.hostPlatform.system}.default
-      inputs.hy3.packages.${pkgs.stdenv.hostPlatform.system}.hy3
-      # pkgs.hyprlandPlugins.hyprexpo
-    ];
   };
 }

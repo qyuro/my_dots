@@ -1,8 +1,3 @@
-{pkgs,inputs,unstable,...}:
-# let ###FOR FLAKE HYPR
-
-  # pkgs-unstable = inputs.hyprland.inputs.nixpkgs.legacyPackages.${pkgs.stdenv.hostPlatform.system};
-# in
 {
   hardware.amdgpu.initrd.enable = true;
   hardware.graphics = {

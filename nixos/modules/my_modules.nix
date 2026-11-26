@@ -1,6 +1,6 @@
 {
   imports = [
-    ###TEST _MY_FLAKE
+    # ./aria2.nix
     ./lecoo-ctrl.nix
     ./boot.nix
     ./amd.nix
@@ -31,6 +31,7 @@
     ./cutter.nix
     ./bitwig.nix
     ./firefox.nix
+    ./stylix.nix
     # ./i2p.nix
     ./lact.nix
     ./tuned.nix
@@ -46,7 +47,7 @@
     #TEST HAPP
     ./happ-module.nix
     ./test-happ.nix
-    ./hyprland.nix
+    # ./hyprland.nix
     ./nixld.nix
     # ./sway.nix
     ./obs.nix
