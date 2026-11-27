@@ -3,6 +3,7 @@
     # ./aria2.nix
     ./lecoo-ctrl.nix
     ./boot.nix
+    ./btrfs.nix
     ./amd.nix
     # ./console.nix
     ./openssh.nix
